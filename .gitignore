@@ -1,0 +1,38 @@
+# 依赖目录
+node_modules/
+**/node_modules/
+
+# 构建产物
+dist/
+build/
+.out/
+**/dist/
+**/build/
+
+# 环境变量（保留 .env.example 模板）
+.env
+.env.local
+.env.*.local
+*.env
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE 配置（保留团队统一的配置可以提交，这里先忽略）
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# 临时文件
+tmp/
+temp/
