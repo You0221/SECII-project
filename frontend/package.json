@@ -1,0 +1,12 @@
+{
+  "name": "campushub-frontend",
+  "version": "0.0.1",
+  "scripts": {
+    "lint": "echo 'TODO: add eslint'",
+    "build": "echo 'TODO: add build'"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vue-tsc": "^2.0.0"
+  }
+}

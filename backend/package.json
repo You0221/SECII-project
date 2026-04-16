@@ -1,0 +1,11 @@
+{
+  "name": "campushub-backend",
+  "version": "0.0.1",
+  "scripts": {
+    "lint": "echo 'TODO: add eslint'",
+    "build": "echo 'TODO: add build'"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
